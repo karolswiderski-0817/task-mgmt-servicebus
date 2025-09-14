@@ -1,0 +1,60 @@
+# Build results
+bin/
+obj/
+out/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.dll
+*.exe
+*.app
+*.so
+*.dylib
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code / VS
+.idea/
+.vscode/
+*.sw?
+*.bak
+*.ncb
+*.aps
+*.pdb
+*.opendb
+*.VC.db
+
+# Logs
+*.log
+
+# Entity Framework Core migrations build artifacts
+*.cache
+*.dbmdl
+
+# SQLite database files (generated locally)
+*.db
+*.db-shm
+*.db-wal
+
+# Test results
+TestResult*/
+*.coverage
+*.coveragexml
+
+# Publish output
+publish/
+*.pubxml
+*.publishproj
+
+# Docker
+docker-compose.override.yml
+.env
+
+# Other
+node_modules/
